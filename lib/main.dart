@@ -984,8 +984,7 @@ class FivePage extends StatelessWidget {
                             borderRadius: BorderRadius.circular(16),
                           ),
 
-                          child: const Icon(
-                            Icons.headphones,
+                          child: const Icon( Icons.headphones,
                             size: 50,
                             color: Colors.deepOrange,
                           ),
@@ -994,8 +993,7 @@ class FivePage extends StatelessWidget {
 
                       const SizedBox(height: 10),
 
-                      const Text( "Wireless Headphone",
-                        style: TextStyle(
+                      const Text( "Wireless Headphone", style: TextStyle(
                           fontSize: 16,
                           fontWeight: FontWeight.bold,
                         ),
@@ -1003,8 +1001,7 @@ class FivePage extends StatelessWidget {
 
                       const SizedBox(height: 5),
 
-                      const Text("\$120",
-                        style: TextStyle(
+                      const Text("\$120", style: TextStyle(
                           color: Colors.green,
                           fontWeight: FontWeight.w600,
                         ),
@@ -1072,8 +1069,7 @@ class FivePage extends StatelessWidget {
                             borderRadius: BorderRadius.circular(16),
                           ),
 
-                          child: const Icon(
-                            Icons.watch,
+                          child: const Icon(Icons.watch,
                             size: 50,
                             color: Colors.blue,
                           ),
@@ -1082,9 +1078,7 @@ class FivePage extends StatelessWidget {
 
                       const SizedBox(height: 10),
 
-                      const Text(
-                        "Smart Watch",
-                        style: TextStyle(
+                      const Text("Smart Watch", style: TextStyle(
                           fontSize: 16,
                           fontWeight: FontWeight.bold,
                         ),
@@ -1092,9 +1086,7 @@ class FivePage extends StatelessWidget {
 
                       const SizedBox(height: 5),
 
-                      const Text(
-                        "\$250",
-                        style: TextStyle(
+                      const Text("\$250", style: TextStyle(
                           color: Colors.green,
                           fontWeight: FontWeight.w600,
                         ),
@@ -1124,8 +1116,7 @@ class FivePage extends StatelessWidget {
                               borderRadius: BorderRadius.circular(10),
                             ),
 
-                            child: const Icon(
-                              Icons.shopping_cart,
+                            child: const Icon( Icons.shopping_cart,
                               color: Colors.white,
                               size: 18,
                             ),
@@ -1156,7 +1147,6 @@ class FivePage extends StatelessWidget {
               ),
 
               itemBuilder: (context, index) {
-
                 return Container(
                   padding: const EdgeInsets.all(12),
 
@@ -1178,7 +1168,7 @@ class FivePage extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
 
-                      /* ---------- Product Image ---------- */
+                      /* ---------- Product Image (Stack Using) ---------- */
                       Expanded(
                         child: Stack(
                           children: [
@@ -1187,19 +1177,17 @@ class FivePage extends StatelessWidget {
                               width: double.infinity,
 
                               decoration: BoxDecoration(
-                                gradient: LinearGradient(
-                                  colors: [
-                                    Colors.blue.shade50,
-                                    Colors.purple.shade50,
-                                  ],
-                                ),
-
                                 borderRadius: BorderRadius.circular(18),
+
+                                gradient: LinearGradient(
+                                  colors: [ Colors.blue.shade50, Colors.purple.shade50,],
+                                  begin: Alignment.centerLeft,
+                                  end: Alignment.centerRight,
+                                ),
                               ),
 
                               child: const Center(
-                                child: Icon(
-                                  Icons.watch_rounded,
+                                child: Icon(Icons.watch_rounded,
                                   size: 60,
                                   color: Color(0xff1E293B),
                                 ),
@@ -1222,8 +1210,7 @@ class FivePage extends StatelessWidget {
                                   borderRadius: BorderRadius.circular(20),
                                 ),
 
-                                child: const Text("-20%",
-                                  style: TextStyle(
+                                child: const Text("-20%", style: TextStyle(
                                     color: Colors.white,
                                     fontSize: 12,
                                     fontWeight: FontWeight.bold,
@@ -1255,13 +1242,11 @@ class FivePage extends StatelessWidget {
                           ],
                         ),
                       ),
-
                       const SizedBox(height: 12),
 
+
                       /* ---------- Category ---------- */
-                      Text(
-                        "Electronics",
-                        style: TextStyle(
+                      Text("Electronics", style: TextStyle(
                           color: Colors.grey.shade600,
                           fontSize: 12,
                           fontWeight: FontWeight.w500,
@@ -1271,9 +1256,7 @@ class FivePage extends StatelessWidget {
                       const SizedBox(height: 4),
 
                       /* ---------- Product Name ---------- */
-                      Text(
-                        "Apple Smart Watch Series ${index + 1}",
-
+                      Text("Apple Smart Watch Series ${index + 1}",
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
 
@@ -1290,9 +1273,7 @@ class FivePage extends StatelessWidget {
                       Row(
                         children: [
 
-                          const Text(
-                            "\$250",
-                            style: TextStyle(
+                          const Text("\$250", style: TextStyle(
                               color: Color(0xff10B981),
                               fontSize: 16,
                               fontWeight: FontWeight.bold,
@@ -1301,12 +1282,10 @@ class FivePage extends StatelessWidget {
 
                           const SizedBox(width: 8),
 
-                          Text(
-                            "\$320",
-                            style: TextStyle(
+                          Text("\$320", style: TextStyle(
                               color: Colors.grey.shade500,
                               fontSize: 13,
-                              decoration: TextDecoration.lineThrough,
+                              decoration: TextDecoration.lineThrough,  // text এর মাঝখানে একটা line দেখানোর জন্য
                             ),
                           ),
                         ],
@@ -1333,17 +1312,14 @@ class FivePage extends StatelessWidget {
                             child: Row(
                               children: const [
 
-                                Icon(
-                                  Icons.star_rounded,
+                                Icon(Icons.star_rounded,
                                   color: Colors.orange,
                                   size: 18,
                                 ),
 
                                 SizedBox(width: 4),
 
-                                Text(
-                                  "4.9",
-                                  style: TextStyle(
+                                Text("4.9", style: TextStyle(
                                     fontWeight: FontWeight.w600,
                                   ),
                                 ),
